@@ -20,6 +20,6 @@ class Solution {
                 st2.push(ch);
             }
         }
-        return st1.equals(st2);
+       return st1.equals(st2);
     }
 }
