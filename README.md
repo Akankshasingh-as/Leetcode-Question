@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0633-sum-of-square-numbers) |
+| [0844-backspace-string-compare](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2460-apply-operations-to-an-array](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/2460-apply-operations-to-an-array) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0844-backspace-string-compare](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/2460-apply-operations-to-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/3498-reverse-degree-of-a-string) |
@@ -422,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Akankshasingh-as/Leetcode-Question/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
